@@ -1,4 +1,4 @@
-name: Certora
+name: Certora Babylon
 
 on:
   pull_request:
@@ -36,15 +36,15 @@ jobs:
         shell: bash
         run: |
           confs=(
-            certora/confs/BabylonCollateralRemovalBounds.conf
-            certora/confs/BabylonLiquidationCollateralBound.conf
-            certora/confs/BabylonLiquidationPaymentBounds.conf
-            certora/confs/BabylonSettlementAccounting.conf
-            certora/confs/BabylonCollateralRestrictions.conf
-            certora/confs/BabylonBorrowingFlagConsistency.conf
-            certora/confs/BabylonDrawnSharesZero.conf
-            certora/confs/BabylonNoCollateralNoDebt.conf
-            certora/confs/BabylonSpokeUserIntegrity.conf
+            certora/babylon/confs/BabylonCollateralRemovalBounds.conf
+            certora/babylon/confs/BabylonLiquidationCollateralBound.conf
+            certora/babylon/confs/BabylonLiquidationPaymentBounds.conf
+            certora/babylon/confs/BabylonSettlementAccounting.conf
+            certora/babylon/confs/BabylonCollateralRestrictions.conf
+            certora/babylon/confs/BabylonBorrowingFlagConsistency.conf
+            certora/babylon/confs/BabylonDrawnSharesZero.conf
+            certora/babylon/confs/BabylonNoCollateralNoDebt.conf
+            certora/babylon/confs/BabylonSpokeUserIntegrity.conf
           )
 
           # Keep the suite explicit and catch stale config/spec paths.

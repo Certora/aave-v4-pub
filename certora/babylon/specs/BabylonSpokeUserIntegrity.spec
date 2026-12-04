@@ -6,7 +6,7 @@
  * Limitation: the first user touched is the reference, so a call that touches only a wrong user passes.
  *
  * To run this spec:
- * certoraRun certora/confs/BabylonSpokeUserIntegrity.conf
+ * certoraRun certora/babylon/confs/BabylonSpokeUserIntegrity.conf
  */
 
 using BabylonSpokeHarness as spoke;
