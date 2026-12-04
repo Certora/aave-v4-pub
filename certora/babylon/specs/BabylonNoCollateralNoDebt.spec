@@ -7,6 +7,7 @@
 // The Hub is the upstream symbolic Hub, with its ERC20 model: its calls and the token transfers write
 // only CVL ghosts, never the Spoke.
 import "./helpers/symbolicRepresentation/SymbolicHub.spec";
+import "./helpers/MulDiv.spec";
 
 // PositionStatusMap is the upstream symbolic bitmap: the bits are the ghosts isBorrowing and
 // isUsingAsCollateral of one user (userGhost), and reserveCountGhost is that user's collateral count.
@@ -22,6 +23,9 @@ persistent ghost uint256 RAY {
 }
 
 methods {
+    function Math.mulDiv(uint256 x, uint256 y, uint256 denominator, Math.Rounding rounding) internal returns (uint256)
+        => exactMulDiv(x, y, denominator, rounding == Math.Rounding.Ceil || rounding == Math.Rounding.Expand);
+
     function MANAGED_COLLATERAL_RESERVE_ID() external returns (uint256) envfree;
     function getReserveCount() external returns (uint256) envfree;
 
